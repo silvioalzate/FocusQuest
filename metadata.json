@@ -1,0 +1,8 @@
+{
+  "name": "FocusQuest",
+  "description": "A white-label PWA designed for adults with ADHD, utilizing CBT principles, an RPG habit system, and AI-powered task breakdown to reduce cognitive load.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
